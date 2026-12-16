@@ -37,3 +37,9 @@ Like correcting an AI's pre-labels for a vision model. The lists and every label
 
 The examples exist only in this probe. Putting human labels into the product (a list baked into the browser, or
 routing to System 2) is a separate decision.
+
+## Human page-labelling kit (`eval/aegis-labelling/`)
+
+- `eval/aegis-labelling/pages.jsonl`: 309 synthetic pages and chats (`t001`–`t309`, 155 Arabic + 154 English) for human judgement of what a 13–15-year-old in Egypt should see.
+- `eval/aegis-labelling/label.html`: offline browser-based labelling tool (open directly in Chrome/Firefox/Edge, load `pages.jsonl`, export `labels-<name>-<count>.jsonl`).
+- `eval/aegis-labelling/START HERE - ابدأ هنا.txt`: bilingual English / Egyptian Arabic instructions for labellers.
